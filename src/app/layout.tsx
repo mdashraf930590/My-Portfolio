@@ -26,7 +26,7 @@ const jetbrainsMono = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://md-ashraf-portfolio.vercel.app"),
+  metadataBase: new URL("https://my-portfolio-two-omega-36.vercel.app"),
   title: {
     default: "Md Ashraf — AI/ML Engineer | Data Scientist | Generative AI Developer",
     template: "%s | Md Ashraf",
