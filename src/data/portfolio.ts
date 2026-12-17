@@ -422,6 +422,25 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
 ];
 
+export const ACCEPTED_PUBLICATION = {
+  title:
+    "Parkinson's Disease or Ageing? Age-Controlled Evaluation of Classical and Foundation-Model Voice Representations",
+  venue: "BRAINCON 2027 · Springer",
+  shortVenue: "BRAINCON 2027 · Springer",
+  host: "Nguyen Tat Thanh University (NTTU), Ho Chi Minh City, Vietnam",
+  status: "Accepted",
+  summary:
+    "Age-controlled evaluation comparing classical acoustic features and speech foundation-model representations to separate Parkinson's disease voice pathology from confounding physiological ageing effects.",
+  tags: [
+    "Parkinson's Disease",
+    "Age-Controlled Evaluation",
+    "Classical Voice Features",
+    "Foundation Models",
+    "Speech Biomarkers",
+    "Springer",
+  ],
+};
+
 export const PUBLICATION = {
   title:
     "Forecasting Traffic Congestion on Indian Roads Using External Information and GNN",
